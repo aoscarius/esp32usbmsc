@@ -1,0 +1,7 @@
+# Name,     Type, SubType, Offset,  Size,      Flags
+nvs,        data, nvs,     ,        20K,
+otadata,    data, ota,     ,        8K,
+app0,       app,  ota_0,   ,        1M,
+app1,       app,  ota_1,   ,        1M,
+spiffs,     data, spiffs,  ,        1M,
+coredump,   data, coredump,,        64K
